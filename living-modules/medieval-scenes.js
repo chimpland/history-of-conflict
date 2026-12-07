@@ -643,7 +643,7 @@
         var cx = cv.getContext('2d');
         cx.clearRect(0, 0, 512, 256);
         cx.textAlign = 'center'; cx.textBaseline = 'middle';
-        cx.font = '600 96px "Avenir Next", "Helvetica Neue", "Segoe UI", Arial, system-ui, sans-serif';
+        cx.font = '700 88px "Libre Baskerville", Georgia, serif';
         cx.fillStyle = '#fff'; cx.shadowColor = 'rgba(255,255,255,0.9)'; cx.shadowBlur = 14;
         cx.fillText('1099', 256, 66); cx.fillText('1187', 256, 194);
         cx.shadowBlur = 0; cx.fillText('1099', 256, 66); cx.fillText('1187', 256, 194);
